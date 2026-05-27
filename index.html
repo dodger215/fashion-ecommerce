@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxe — Modern Fashion</title>
+  <meta name="description" content="Discover premium fashion curated for the modern woman. Soft blues, bold looks, timeless style." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <!-- Announcement bar -->
+  <div class="banner-strip">
+    🚚 Free shipping on orders over $75 &nbsp;·&nbsp; <a href="/products.html">Shop the new arrivals →</a>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">Luxe<span>.</span></a>
+      <div class="nav-links">
+        <a href="/products.html" class="nav-link">Shop All</a>
+        <a href="/products.html?category=womens-dresses" class="nav-link">Dresses</a>
+        <a href="/products.html?category=tops-for-women" class="nav-link">Tops</a>
+        <a href="/products.html?category=womens-bags" class="nav-link">Bags</a>
+        <a href="/products.html?category=beauty" class="nav-link">Beauty</a>
+      </div>
+      <div class="nav-actions">
+        <button class="nav-icon-btn" id="searchBtn" title="Search">
+          <i data-lucide="search" class="w-5 h-5"></i>
+        </button>
+        <a href="/cart.html" class="nav-icon-btn" title="Cart">
+          <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+          <span class="cart-badge">0</span>
+        </a>
+        <button class="nav-icon-btn" title="Account">
+          <i data-lucide="user" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <span class="hero-overline">
+        <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+        New Season 2026
+      </span>
+      <h1 class="hero-title">
+        Dress for the<br/>
+        life you <em>love.</em>
+      </h1>
+      <p class="hero-sub">
+        Premium collections crafted for the modern woman — where Scandinavian minimalism meets bold, expressive fashion.
+      </p>
+      <div class="hero-actions">
+        <a href="/products.html" class="btn-dark">
+          <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+          Shop Collection
+        </a>
+        <a href="/products.html" class="btn-outline">View Lookbook</a>
+      </div>
+      <div class="hero-stat">
+        <div>
+          <p class="hero-stat-num">2.4k+</p>
+          <p class="hero-stat-label">Happy<br/>Customers</p>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div>
+          <p class="hero-stat-num">320+</p>
+          <p class="hero-stat-label">Curated<br/>Products</p>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div>
+          <p class="hero-stat-num">48h</p>
+          <p class="hero-stat-label">Express<br/>Delivery</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual" id="heroVisual">
+      <!-- Slideshow injected here -->
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="page-section" style="background:var(--neutral-1)">
+    <div class="page-wrap">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-overline">Browse by type</p>
+        <h2 class="section-title">Shop by Category</h2>
+        <p class="section-sub">Find exactly what you're looking for across our curated departments.</p>
+      </div>
+      <div id="categoriesRow" class="categories-row">
+        <div style="grid-column:1/-1;text-align:center;padding:2rem"><div class="loader" style="margin:auto"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="page-section" id="featured">
+    <div class="page-wrap">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-overline">Editor's picks</p>
+        <h2 class="section-title">Featured Pieces</h2>
+        <p class="section-sub">Hand-selected items that define the season's most coveted looks.</p>
+      </div>
+      <div id="featuredGrid" class="products-grid">
+        <div style="grid-column:1/-1;display:flex;justify-content:center;padding:4rem 0"><div class="loader"></div></div>
+      </div>
+      <div style="text-align:center;margin-top:3rem" data-aos="fade-up">
+        <a href="/products.html" class="btn-outline">View all products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections -->
+  <section class="page-section" style="background:var(--neutral-1)">
+    <div class="page-wrap">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-overline">Curated Worlds</p>
+        <h2 class="section-title">Collections</h2>
+      </div>
+      <div id="collectionsGrid" class="collection-grid">
+        <div style="grid-column:1/-1;text-align:center;padding:3rem"><div class="loader" style="margin:auto"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust strip -->
+  <section class="page-section-sm" style="border-top:1.5px solid var(--neutral-2)">
+    <div class="page-wrap">
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem" data-aos="fade-up">
+        <div style="text-align:center;padding:1.5rem;background:var(--neutral-1);border-radius:1.25rem">
+          <i data-lucide="truck" style="width:2rem;height:2rem;color:var(--blue-3);margin:0 auto 1rem"></i>
+          <h3 style="font-weight:700;font-size:.9375rem;margin-bottom:.25rem">Free Shipping</h3>
+          <p style="font-size:.8125rem;color:var(--neutral-4)">On orders over $75</p>
+        </div>
+        <div style="text-align:center;padding:1.5rem;background:var(--neutral-1);border-radius:1.25rem">
+          <i data-lucide="refresh-cw" style="width:2rem;height:2rem;color:var(--blue-3);margin:0 auto 1rem"></i>
+          <h3 style="font-weight:700;font-size:.9375rem;margin-bottom:.25rem">Easy Returns</h3>
+          <p style="font-size:.8125rem;color:var(--neutral-4)">30-day return window</p>
+        </div>
+        <div style="text-align:center;padding:1.5rem;background:var(--neutral-1);border-radius:1.25rem">
+          <i data-lucide="shield-check" style="width:2rem;height:2rem;color:var(--blue-3);margin:0 auto 1rem"></i>
+          <h3 style="font-weight:700;font-size:.9375rem;margin-bottom:.25rem">Secure Checkout</h3>
+          <p style="font-size:.8125rem;color:var(--neutral-4)">100% safe & encrypted</p>
+        </div>
+        <div style="text-align:center;padding:1.5rem;background:var(--neutral-1);border-radius:1.25rem">
+          <i data-lucide="headphones" style="width:2rem;height:2rem;color:var(--blue-3);margin:0 auto 1rem"></i>
+          <h3 style="font-weight:700;font-size:.9375rem;margin-bottom:.25rem">24/7 Support</h3>
+          <p style="font-size:.8125rem;color:var(--neutral-4)">We're always here for you</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="background:var(--dark);color:#fff;padding:4rem 0 2rem">
+    <div class="page-wrap">
+      <div style="display:grid;grid-template-columns:1fr;gap:3rem;margin-bottom:3rem">
+        <div style="max-width:22rem">
+          <div class="nav-logo" style="color:#fff;margin-bottom:1rem;display:block">Luxe<span style="color:var(--blue-2)">.</span></div>
+          <p style="font-size:.875rem;color:#9ca3af;line-height:1.7;margin-bottom:1.5rem">Modern fashion for the modern woman. Curated collections that celebrate bold confidence and timeless elegance.</p>
+          <div style="display:flex;gap:.75rem">
+            <a href="#" style="width:2.25rem;height:2.25rem;border-radius:50%;background:#1f2937;display:flex;align-items:center;justify-content:center;color:#9ca3af;transition:background .2s"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+            <a href="#" style="width:2.25rem;height:2.25rem;border-radius:50%;background:#1f2937;display:flex;align-items:center;justify-content:center;color:#9ca3af;transition:background .2s"><i data-lucide="twitter" class="w-4 h-4"></i></a>
+            <a href="#" style="width:2.25rem;height:2.25rem;border-radius:50%;background:#1f2937;display:flex;align-items:center;justify-content:center;color:#9ca3af;transition:background .2s"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem">
+          <div>
+            <h4 style="font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#6b7280;margin-bottom:1rem">Shop</h4>
+            <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.625rem">
+              <li><a href="/products.html" style="color:#9ca3af;text-decoration:none;font-size:.875rem;transition:color .2s" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#9ca3af'">All Products</a></li>
+              <li><a href="/products.html?category=womens-dresses" style="color:#9ca3af;text-decoration:none;font-size:.875rem;transition:color .2s" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#9ca3af'">Dresses</a></li>
+              <li><a href="/products.html?category=beauty" style="color:#9ca3af;text-decoration:none;font-size:.875rem;transition:color .2s" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#9ca3af'">Beauty</a></li>
+              <li><a href="/products.html?category=womens-bags" style="color:#9ca3af;text-decoration:none;font-size:.875rem;transition:color .2s" onmouseover="this.style.color='#fff'" onmouseout="this.style.color='#9ca3af'">Bags</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 style="font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#6b7280;margin-bottom:1rem">Help</h4>
+            <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.625rem">
+              <li><a href="#" style="color:#9ca3af;text-decoration:none;font-size:.875rem">FAQ</a></li>
+              <li><a href="#" style="color:#9ca3af;text-decoration:none;font-size:.875rem">Shipping</a></li>
+              <li><a href="#" style="color:#9ca3af;text-decoration:none;font-size:.875rem">Returns</a></li>
+              <li><a href="#" style="color:#9ca3af;text-decoration:none;font-size:.875rem">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div style="border-top:1px solid #1f2937;padding-top:1.5rem;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;font-size:.8125rem;color:#4b5563">
+        <p>© 2026 Luxe Fashion. All rights reserved.</p>
+        <div style="display:flex;gap:1.25rem"><a href="#" style="color:#4b5563;text-decoration:none">Privacy</a><a href="#" style="color:#4b5563;text-decoration:none">Terms</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

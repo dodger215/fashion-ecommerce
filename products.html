@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop — Luxe Fashion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">Luxe<span>.</span></a>
+      <div class="nav-links">
+        <a href="/products.html" class="nav-link active">Shop All</a>
+        <a href="/products.html?category=womens-dresses" class="nav-link">Dresses</a>
+        <a href="/products.html?category=beauty" class="nav-link">Beauty</a>
+      </div>
+      <div class="nav-actions">
+        <a href="/cart.html" class="nav-icon-btn"><i data-lucide="shopping-bag" class="w-5 h-5"></i><span class="cart-badge">0</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <div style="padding-top:5.5rem;padding-bottom:4rem">
+    <div class="page-wrap">
+      <!-- Breadcrumb -->
+      <div style="display:flex;align-items:center;gap:.5rem;font-size:.8125rem;color:var(--neutral-3);margin-bottom:2rem">
+        <a href="/" style="color:inherit;text-decoration:none;transition:color .2s" onmouseover="this.style.color='var(--dark)'" onmouseout="this.style.color='var(--neutral-3)'">Home</a>
+        <i data-lucide="chevron-right" style="width:.875rem;height:.875rem"></i>
+        <span style="color:var(--dark);font-weight:500">Shop</span>
+      </div>
+
+      <div class="shop-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+          <span class="sidebar-label">Search</span>
+          <div class="sidebar-search-wrap">
+            <i data-lucide="search"></i>
+            <input type="text" id="searchInput" class="sidebar-search" placeholder="Search products…" autocomplete="off" />
+          </div>
+          <span class="sidebar-label">Categories</span>
+          <div id="filterCategories" class="sidebar-cats">
+            <div style="text-align:center;padding:1rem"><div class="loader" style="margin:auto"></div></div>
+          </div>
+        </aside>
+
+        <!-- Main -->
+        <section>
+          <div class="products-header">
+            <h1 id="pageTitle">All Products</h1>
+            <span id="resultsCount" class="results-count"></span>
+          </div>
+          <div id="productsGrid" class="products-grid">
+            <div style="grid-column:1/-1;display:flex;justify-content:center;padding:5rem 0"><div class="loader"></div></div>
+          </div>
+          <div style="text-align:center;margin-top:3rem">
+            <button id="loadMoreBtn" class="btn-outline" style="display:none">Load more</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script type="module" src="/products.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Cart — Luxe Fashion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body style="background:var(--neutral-1)">
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">Luxe<span>.</span></a>
+      <div class="nav-actions">
+        <a href="/cart.html" class="nav-icon-btn"><i data-lucide="shopping-bag" class="w-5 h-5"></i><span class="cart-badge">0</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <main style="padding-top:5.5rem;padding-bottom:4rem">
+    <div class="page-wrap">
+      <h1 style="font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;color:var(--dark);letter-spacing:-.02em;margin-bottom:2rem">Shopping Cart</h1>
+      <div class="cart-layout">
+        <div class="cart-panel" id="cartItems">
+          <div style="text-align:center;padding:3rem"><div class="loader" style="margin:auto"></div></div>
+        </div>
+        <div class="order-summary" id="orderSummary">
+          <h2 style="font-size:1.125rem;font-weight:700;color:var(--dark);margin-bottom:1.5rem">Order Summary</h2>
+          <div style="display:flex;flex-direction:column;gap:.875rem;font-size:.875rem;border-bottom:1.5px solid var(--neutral-2);padding-bottom:1.25rem;margin-bottom:1.25rem">
+            <div style="display:flex;justify-content:space-between"><span style="color:var(--neutral-4)">Subtotal</span><span id="subTotal" style="font-weight:600;color:var(--dark)">$0.00</span></div>
+            <div style="display:flex;justify-content:space-between"><span style="color:var(--neutral-4)">Shipping</span><span style="font-weight:600;color:#15803d">Free</span></div>
+            <div style="display:flex;justify-content:space-between"><span style="color:var(--neutral-4)">Tax (8%)</span><span id="taxAmt" style="font-weight:600;color:var(--dark)">$0.00</span></div>
+          </div>
+          <div style="display:flex;justify-content:space-between;font-size:1.125rem;font-weight:800;color:var(--dark);margin-bottom:1.75rem">
+            <span>Total</span><span id="totalAmt">$0.00</span>
+          </div>
+          <button class="btn-blue" style="width:100%;margin-bottom:1rem" onclick="alert('Checkout is a demo')">
+            <i data-lucide="lock" style="width:1rem;height:1rem"></i> Secure Checkout
+          </button>
+          <a href="/products.html" style="display:block;text-align:center;font-size:.875rem;color:var(--neutral-4);text-decoration:none;transition:color .2s" onmouseover="this.style.color='var(--dark)'" onmouseout="this.style.color='var(--neutral-4)'">← Continue Shopping</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script type="module" src="/cart.js"></script>
+</body>
+</html>
